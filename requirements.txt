@@ -1,0 +1,7 @@
+tensorflow
+keras
+streamlit
+nltk
+opencv-python
+numpy
+Pillow
